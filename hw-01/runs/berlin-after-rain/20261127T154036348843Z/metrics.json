@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": 0.11171374999685213,
+  "load_s": null,
+  "latency_s": [
+    1.696014582994394,
+    1.7591297920007491,
+    1.7240321669960395,
+    1.718545499999891,
+    1.712934540992137,
+    1.7422555410012137,
+    1.7453155420080293,
+    1.7517828330019256,
+    1.7198347499943338,
+    1.7377049170027021
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "idea": "Berlin After the Rain is a series of ten urban photographs in a shared palette, from a neighborhood U-Bahn entrance to the still water of the Landwehr Canal. I chose it because rain brings out the colors and reflections in ordinary places I pass in the city where I live.",
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "size": "512x512",
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null
+  },
+  "assets": [
+    {
+      "file": "01-innsbrucker-platz.png",
+      "bytes": 455877,
+      "sha256": "e83d9e5fbc6250449df5330603170b394d9af379f1dd98b7e6ce18bd6df9e772",
+      "prompt": "Berlin just after a rain shower, documentary street photography, 35 mm lens, square composition, subdued slate-blue clouds, restrained amber accents, wet surfaces with natural reflections, soft natural grain, realistic proportions, no legible lettering, no watermarks. Street stairs to the U-Bahn near Innsbrucker Platz, wet metal railings, one umbrella.",
+      "seed": 1790
+    },
+    {
+      "file": "02-kreuzberg-spaeti.png",
+      "bytes": 474482,
+      "sha256": "8b7c169b2f3623a8ce63632b680ffd1babaf79c20f0c5498a679785fd745b329",
+      "prompt": "Berlin just after a rain shower, documentary street photography, 35 mm lens, square composition, subdued slate-blue clouds, restrained amber accents, wet surfaces with natural reflections, soft natural grain, realistic proportions, no legible lettering, no watermarks. A narrow Kreuzberg corner shop with warmly lit windows, glass bottles and an empty wet sidewalk.",
+      "seed": 1791
+    },
+    {
+      "file": "03-prenzlauer-berg-tram.png",
+      "bytes": 510757,
+      "sha256": "82e3767775ceaf6ac7e7e16672fb62af71ce7ec09dc1d93ef270cb68e611be52",
+      "prompt": "Berlin just after a rain shower, documentary street photography, 35 mm lens, square composition, subdued slate-blue clouds, restrained amber accents, wet surfaces with natural reflections, soft natural grain, realistic proportions, no legible lettering, no watermarks. A yellow Berlin tram turning across gleaming rails at a Prenzlauer Berg intersection.",
+      "seed": 1792
+    },
+    {
+      "file": "04-neukoelln-courtyard.png",
+      "bytes": 507274,
+      "sha256": "02316d14f673404f5f61f806776276ec1e63c7c7c2d2e6ce69e770f93e956df5",
+      "prompt": "Berlin just after a rain shower, documentary street photography, 35 mm lens, square composition, subdued slate-blue clouds, restrained amber accents, wet surfaces with natural reflections, soft natural grain, realistic proportions, no legible lettering, no watermarks. An empty Neuk\u00f6lln courtyard framed by an archway, bicycles and rain-darkened brick.",
+      "seed": 1793
+    },
+    {
+      "file": "05-landwehr-canal.png",
+      "bytes": 462179,
+      "sha256": "663a99afa5c89e519615b0c0007cd26811f7856e66cc7ef5e338e3f762190f70",
+      "prompt": "Berlin just after a rain shower, documentary street photography, 35 mm lens, square composition, subdued slate-blue clouds, restrained amber accents, wet surfaces with natural reflections, soft natural grain, realistic proportions, no legible lettering, no watermarks. Low clouds over the Landwehr Canal, a quiet towpath and silver ripples under a stone bridge.",
+      "seed": 1794
+    },
+    {
+      "file": "06-tempelhofer-feld.png",
+      "bytes": 453865,
+      "sha256": "73f4139b9d67acb7de90aa242476ed47b3e4b8e802ea28f2b632181a34ed1e9c",
+      "prompt": "Berlin just after a rain shower, documentary street photography, 35 mm lens, square composition, subdued slate-blue clouds, restrained amber accents, wet surfaces with natural reflections, soft natural grain, realistic proportions, no legible lettering, no watermarks. An abandoned runway at Tempelhofer Feld, wide puddles, one distant cyclist under a clearing sky.",
+      "seed": 1795
+    },
+    {
+      "file": "07-oberbaum-bridge.png",
+      "bytes": 388464,
+      "sha256": "84a7395647d7a0a99945bedfc903a6e1530a9b50a679722d8f3b5b157f842e63",
+      "prompt": "Berlin just after a rain shower, documentary street photography, 35 mm lens, square composition, subdued slate-blue clouds, restrained amber accents, wet surfaces with natural reflections, soft natural grain, realistic proportions, no legible lettering, no watermarks. Red-brick towers of Oberbaum Bridge viewed from the riverbank, amber lights reflected in the Spree.",
+      "seed": 1796
+    },
+    {
+      "file": "08-wedding-balcony.png",
+      "bytes": 415171,
+      "sha256": "49dae46b1c31bd67b50c35d09cae1cf64f58009d8924dd2422e6971923f67b19",
+      "prompt": "Berlin just after a rain shower, documentary street photography, 35 mm lens, square composition, subdued slate-blue clouds, restrained amber accents, wet surfaces with natural reflections, soft natural grain, realistic proportions, no legible lettering, no watermarks. View from a Wedding apartment balcony, raindrops on the rail and wet rooftops across the street.",
+      "seed": 1797
+    },
+    {
+      "file": "09-charlottenburg-cafe.png",
+      "bytes": 465093,
+      "sha256": "9ca3697542a9be1a73ef24cd695741a3209dafadf80737808da2d3684ff79557",
+      "prompt": "Berlin just after a rain shower, documentary street photography, 35 mm lens, square composition, subdued slate-blue clouds, restrained amber accents, wet surfaces with natural reflections, soft natural grain, realistic proportions, no legible lettering, no watermarks. Empty outdoor cafe chairs at a Charlottenburg corner, a striped awning dripping onto pale paving stones.",
+      "seed": 1798
+    },
+    {
+      "file": "10-schoeneberg-market.png",
+      "bytes": 478603,
+      "sha256": "8cdc06311b04d03623500541a26d0304312674c61884db82ec1abdadc0083991",
+      "prompt": "Berlin just after a rain shower, documentary street photography, 35 mm lens, square composition, subdued slate-blue clouds, restrained amber accents, wet surfaces with natural reflections, soft natural grain, realistic proportions, no legible lettering, no watermarks. Closing time at an outdoor market in Sch\u00f6neberg, flattened cardboard and a lone produce crate on wet cobbles.",
+      "seed": 1799
+    }
+  ],
+  "status": "complete"
+}
